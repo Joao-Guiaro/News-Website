@@ -65,6 +65,9 @@ a:hover {
     grid-template-rows: 1fr 1fr;
     gap: 1rem;
 }
+.noticia-lateral:hover{
+    transform: translateY(-0.3rem);
+}
 .noticia-lateral{
     box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;;
     padding: 0.5rem;
@@ -72,6 +75,7 @@ a:hover {
     display: flex;
     align-items: center;
     gap: 10px;
+    transition: 0.3s;
     box-sizing: border-box;
     overflow: hidden;
     width: 60vh;
@@ -83,7 +87,6 @@ a:hover {
     object-fit: cover;
     border-radius: 1rem;
 }
-
 .noticia-lateral-conteudo{
     padding: 1rem;
 }
